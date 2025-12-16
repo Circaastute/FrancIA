@@ -1,0 +1,7 @@
+{
+  "name": "LinguaFrancIA",
+  "description": "An AI-powered French tutor that takes you from absolute beginner (A1) to advanced proficiency (C1) using dynamic curriculum generation and real-time conversation practice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
